@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>STAR/FLEET</title>
-<meta name="description" content="Four terminal applications by bstar: STAR/AMP, a music player; STAR/CORD, a Discord client; STAR/FOLD, a file manager; and STAR/KIT, the foundation they share.">
+<meta name="description" content="Four terminal applications by bstar: STAR/AMP, a music player; STAR/CORD, a Discord client; STAR/FOLD, a file manager; and STAR/CORE, the foundation they share.">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="img/staramp.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -26,7 +26,7 @@
 <span class="c15">██║     ███████╗███████╗███████╗   ██║   </span>
 <span class="c15">╚═╝     ╚══════╝╚══════╝╚══════╝   ╚═╝   </span></span></pre>
 <p class="strap"><span class="c8">░▒▓</span> bstar presents · four terminal apps · one foundation <span class="c8">▓▒░</span></p>
-<p class="nav">[ <a href="#fleet">fleet</a> ] [ <a href="#staramp">amp</a> ] [ <a href="#starcord">cord</a> ] [ <a href="#starfold">fold</a> ] [ <a href="#starkit">kit</a> ] [ <a href="#install">install</a> ] [ <a href="#greetz">greetz</a> ]</p>
+<p class="nav">[ <a href="#fleet">fleet</a> ] [ <a href="#staramp">amp</a> ] [ <a href="#starcord">cord</a> ] [ <a href="#starfold">fold</a> ] [ <a href="#starcore">core</a> ] [ <a href="#install">install</a> ] [ <a href="#greetz">greetz</a> ]</p>
 <pre class="prompt"><span class="c7">C:\STAR\&gt;</span> <span class="c15">type FLEET.NFO</span><span class="blink c15">▌</span></pre>
 </header>
 
@@ -76,11 +76,11 @@ Each program is a single binary and a directory of its own files.</p>
 <td><span data-repo="starfold" data-field="date">2026-09-16</span></td>
 </tr>
 <tr>
-<td class="app"><span class="glyph" aria-hidden="true">≡</span><a href="#starkit">STAR/KIT</a></td>
+<td class="app"><span class="glyph" aria-hidden="true">≡</span><a href="#starcore">STAR/CORE</a></td>
 <td>the shared foundation</td>
-<td><a data-repo="starkit" data-field="version-link" href="https://github.com/bstar/starkit/tags"><span data-repo="starkit" data-field="version">v0.2.1</span></a></td>
-<td><span data-repo="starkit" data-field="ci">[ -- ]</span></td>
-<td><span data-repo="starkit" data-field="date">2026-09-15</span></td>
+<td><a data-repo="starcore" data-field="version-link" href="https://github.com/bstar/starcore/tags"><span data-repo="starcore" data-field="version">v0.2.1</span></a></td>
+<td><span data-repo="starcore" data-field="ci">[ -- ]</span></td>
+<td><span data-repo="starcore" data-field="date">2026-09-15</span></td>
 </tr>
 </tbody>
 </table>
@@ -191,7 +191,7 @@ before you decide. Not affiliated with, or endorsed by, Discord.</p>
 <span class="c8">│</span>   <span class="c11">staramp/</span>                    dir  <span class="c8">│</span>
 <span class="c8">│</span> <span class="c14">*</span> <span class="c11">starcord/</span>                   dir  <span class="c8">│</span>
 <span class="c8">│</span> <span class="c14">*</span> <span class="c11">starfold/</span>                   dir  <span class="c8">│</span>
-<span class="c8">│</span>   <span class="c11">starkit/</span>                    dir  <span class="c8">│</span>
+<span class="c8">│</span>   <span class="c11">starcore/</span>                    dir  <span class="c8">│</span>
 <span class="c8">│</span>   notes.md                    2.1k <span class="c8">│</span>
 <span class="c8">│</span> <span class="c8">┌ preview ────────────────────────┐</span><span class="c8">│</span>
 <span class="c8">│</span> <span class="c8">│</span> <span class="c15"># STAR/FOLD</span>                     <span class="c8">│</span><span class="c8">│</span>
@@ -224,14 +224,14 @@ LAST ....: <span class="v" data-repo="starfold" data-field="date">2026-09-16</sp
 </div>
 </section>
 
-<!-- STAR/KIT ------------------------------------------------------------- -->
+<!-- STAR/CORE ------------------------------------------------------------- -->
 
-<section class="app" id="starkit">
-<h3>╡ STAR/KIT ╞</h3>
+<section class="app" id="starcore">
+<h3>╡ STAR/CORE ╞</h3>
 <p class="tagline">The foundation the other three stand on.</p>
 <div class="cols stack">
 <div class="art">
-<pre class="mock" aria-hidden="true"><span class="c8">┌─</span><span class="c14"> STAR/KIT · themes </span><span class="c8">───────────────┐</span>
+<pre class="mock" aria-hidden="true"><span class="c8">┌─</span><span class="c14"> STAR/CORE · themes </span><span class="c8">───────────────┐</span>
 <span class="c8">│</span> <span class="c13">▓</span> catppuccin-mocha <span class="c5">▓</span> dracula       <span class="c8">│</span>
 <span class="c8">│</span> <span class="c15">▓</span> catppuccin-latte <span class="c9">▓</span> nord          <span class="c8">│</span>
 <span class="c8">│</span> <span class="c2">▓</span> winamp-classic   <span class="c13">▓</span> rose-pine     <span class="c8">│</span>
@@ -260,13 +260,13 @@ the answer between them would have meant maintaining three of everything.</p>
 <p>This is not a general TUI framework. Its API is what the three programs
 needed, and it grows when one of them needs more.</p>
 <h4>USE IT</h4>
-<p class="get"><code>starkit = { git = "https://github.com/bstar/starkit", tag = "<span data-repo="starkit" data-field="tag">v0.2.1</span>" }</code></p>
+<p class="get"><code>starcore = { git = "https://github.com/bstar/starcore", tag = "<span data-repo="starcore" data-field="tag">v0.2.1</span>" }</code></p>
 <p>Versions are 0.x and tagged; each application pins a tag. The tag above is
-the newest one pushed. The <a href="https://github.com/bstar/starkit">repository</a>
-and its <a href="https://github.com/bstar/starkit/tree/main/docs">docs</a>.</p>
-<pre class="status">LATEST ..: <span class="v" data-repo="starkit" data-field="version">v0.2.1</span>
-CI ......: <span data-repo="starkit" data-field="ci">[ -- ]</span>
-LAST ....: <span class="v" data-repo="starkit" data-field="date">2026-09-15</span></pre>
+the newest one pushed. The <a href="https://github.com/bstar/starcore">repository</a>
+and its <a href="https://github.com/bstar/starcore/tree/main/docs">docs</a>.</p>
+<pre class="status">LATEST ..: <span class="v" data-repo="starcore" data-field="version">v0.2.1</span>
+CI ......: <span data-repo="starcore" data-field="ci">[ -- ]</span>
+LAST ....: <span class="v" data-repo="starcore" data-field="date">2026-09-15</span></pre>
 </div>
 </div>
 </section>

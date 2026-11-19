@@ -4,7 +4,7 @@ One page for the STAR family of terminal applications:
 [STAR/AMP](https://github.com/bstar/staramp), a music player;
 [STAR/CORD](https://github.com/bstar/starcord), a Discord client;
 [STAR/FOLD](https://github.com/bstar/starfold), a file manager; and
-[STAR/KIT](https://github.com/bstar/starkit), the foundation crate they share.
+[STAR/CORE](https://github.com/bstar/starcore), the foundation crate they share.
 
 It is published at <https://bstar.github.io/starfleet/>.
 

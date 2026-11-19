@@ -14,7 +14,7 @@
 
 (function () {
   const OWNER = "bstar";
-  const REPOS = ["staramp", "starcord", "starfold", "starkit"];
+  const REPOS = ["staramp", "starcord", "starfold", "starcore"];
   const API = "https://api.github.com";
   const CACHE_TTL = 60 * 60 * 1000;          // refetch after an hour
   const MISSING_TTL = 24 * 60 * 60 * 1000;   // remember a 404 on releases for a day

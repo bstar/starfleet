@@ -27,7 +27,7 @@ build step, no framework, no package manager: `index.html`, `style.css`,
   `rem`, and `.screen` snaps its left margin with `round()` where supported.
 - The font is 16px; the footer's `[ 2x ]` switch makes it 32px, never anything
   in between.
-- Display names in prose are STAR/AMP, STAR/CORD, STAR/FOLD, STAR/KIT and
+- Display names in prose are STAR/AMP, STAR/CORD, STAR/FOLD, STAR/CORE and
   STAR/FLEET; repositories, binaries and URLs are lowercase.
 - No Star Trek: no quotes, no arrowhead, no "boldly". The name is a pun on
   the family name and stays its own thing.
