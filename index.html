@@ -279,6 +279,12 @@ LAST ....: <span class="v" data-repo="starcore" data-field="date">2026-09-15</sp
 <span class="k">  APPIMAGE ...:</span> <code>chmod +x &lt;app&gt;-*-x86_64.AppImage &amp;&amp; ./&lt;app&gt;-*.AppImage</code>
 <span class="k">  SOURCE .....:</span> <code>cargo build --release</code> with a current stable Rust
 <span class="k">  MACOS ......:</span> Apple Silicon archive, or Nix
+<span class="k">  ARCH .......:</span> add the signed [star] repository once, from
+                <a href="https://github.com/bstar/star-packages">github.com/bstar/star-packages</a>, then
+                <code>sudo pacman -S staramp starfold</code>; they update with the system
+<span class="k">  OMARCHY ....:</span> the same repository, and <code>omarchy update</code> keeps them current.
+                STAR/AMP has an optional bar widget:
+                <code>omarchy plugin add https://github.com/bstar/staramp.git</code>
 
   Linux x86_64 and aarch64. Each program keeps its own files in one directory
   and nothing else is written anywhere.</pre>
